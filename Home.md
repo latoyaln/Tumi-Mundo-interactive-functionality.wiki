@@ -4,11 +4,11 @@ Welcome to the Tumi-Mundo-interactive-functionality wiki!
 
 In deze repository doorloop ik de development lifecycle.
 
-*  [Analyseren 🧐](https://github.com/latoyaln/tumi-mundo-server-side-website/wiki/1.-Analyseren)
-*  [Ontwerpen ✏️](https://github.com/latoyaln/tumi-mundo-server-side-website/wiki/2.-Ontwerpen)
-*  [Bouwen 🔧](https://github.com/latoyaln/tumi-mundo-server-side-website/wiki/3.-Bouwen)
-*  [Integreren 📤](https://github.com/latoyaln/tumi-mundo-server-side-website/wiki/4.-Integreren)
-*  [Testen 🔬](https://github.com/latoyaln/tumi-mundo-server-side-website/wiki/5.-Testen)
+*  [Analyseren 🧐](https://github.com/latoyaln/Tumi-Mundo-interactive-functionality/wiki/1.-Analyseren)
+*  [Ontwerpen ✏️](https://github.com/latoyaln/Tumi-Mundo-interactive-functionality/wiki/2.-Ontwerpen)
+*  [Bouwen 🔧](https://github.com/latoyaln/Tumi-Mundo-interactive-functionality/wiki/3.-Bouwen)
+*  [Integreren 📤](https://github.com/latoyaln/Tumi-Mundo-interactive-functionality/wiki/4.-Integreren)
+*  [Testen 🔬](https://github.com/latoyaln/Tumi-Mundo-interactive-functionality/wiki/5.-Testen)
 
 
 ### De opdracht:
